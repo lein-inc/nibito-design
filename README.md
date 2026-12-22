@@ -4,3 +4,5 @@
 - 生成元: `~/Desktop/claude_data/nibito/lp_design/`（tpl.html → build.py → index.html。平文はこのリポジトリに置かない）
 - 画像: `img/` は平文（抽象的な光の写真のみ）
 - 暗号化: `STATICRYPT_PASSWORD="nibito-design-2026" npx -y staticrypt ~/Desktop/claude_data/nibito/lp_design/index.html -d . --short --remember 30 -t password_template_mono.html --template-title "ニビト デザイン案 v1" ...`（他の template 引数は nibito-lp/README.md と同じ）
+
+- Ver2（格子を抑えたシンプル版）: https://lein-inc.github.io/nibito-design/v2/ （同じ pw）。生成元 tpl_v2.html → `python3 build.py v2` → v2/index.html → staticrypt -d v2
