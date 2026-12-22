@@ -8,3 +8,6 @@
 - Ver2（格子を抑えたシンプル版）: https://lein-inc.github.io/nibito-design/v2/ （同じ pw）。生成元 tpl_v2.html → `python3 build.py v2` → v2/index.html → staticrypt -d v2
 
 - カラー案 B（生成りと墨・淡）: https://lein-inc.github.io/nibito-design/c2/ ／ C（白と鉄紺）: https://lein-inc.github.io/nibito-design/c3/ （同じ pw・`python3 build.py c2|c3`）
+
+- プライバシーポリシー（下層）: https://lein-inc.github.io/nibito-design/privacy/ （同じ pw）。生成元 tpl_privacy.html → `python3 build.py privacy`
+- 一括公開: `~/Desktop/claude_data/nibito/lp_design/publish.sh "メッセージ"`（v1/c2/c3/v2/privacy をビルド→staticrypt→push）
